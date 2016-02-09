@@ -17,3 +17,5 @@
 
 ### 3. welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?
 -`Ruimtelijk inzicht.`
+
+https://www.youtube.com/watch?v=Pkdcnmx1vCI
