@@ -53,19 +53,19 @@
 - 
 
 ###5. 5 testflows:
-- Laddering interview
+- Laddering interview:
 Door middel van een laddering interview kan je erachter komen hoe een student denkt en doet.
 
-- Focus group 
+- Focus group:
 Het doel van een focus group is om meerdere mensen erover te laten praten die punten met elkaar bespreken.
 
-- Enquete
+- Enquete:
 Uit een enquête kan je verschillende resultaten behalen die een persoon niet in je gezicht durft te zeggen of bekennen.
 
-- Huiswerk dagboek
+- Huiswerk dagboek:
 Een huiswerk dagboek zorgt ervoor dat je niets vergeet en weet hoe je hebt gehandeld.
 
-- Experiment observatie
+- Experiment observatie:
 Een observatie kijk jij hoe een persoon doet en handelt. Hierdoor kan je goed observeren wat zo een student doet.
 
 ###6. één flow om te testen:
