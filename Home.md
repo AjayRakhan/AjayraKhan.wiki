@@ -1,6 +1,6 @@
 # Welcome to the Ajay Rakhan wiki!
 
-## Les02
+## Les02 Analyse
 ###1. 20 problematische overgangen:
 - Slapen / Wakker
 - Vies / Schoon gedoucht
@@ -66,10 +66,47 @@ Uit een enquête kan je verschillende resultaten behalen die een persoon niet in
 Een huiswerk dagboek zorgt ervoor dat je niets vergeet en weet hoe je hebt gehandeld.
 
 - Experiment observatie:
-Een observatie kijk jij hoe een persoon doet en handelt. Hierdoor kan je goed observeren wat zo een student doet.
+Tijdens een observatie kijk jij hoe een persoon doet en handelt. Hierdoor kan je goed observeren wat zo een student doet.
 
 ###6. één flow om te testen:
 - 
+
+## Prototype
+###1. Ontdek de Q Edison als prototyping platform
+1. wat kan hij zoal?
+- Voortbewegen
+- Objecten zien
+- Lijnen volgen
+- Instructies volgen
+- Geluid meten
+- Licht volgen
+
+2. welke zintuigen heeft een Q Edison (afferent, inputs)
+- Horen
+- Zien
+
+3. welke actuatoren? (efferent, outputs)
+- Licht maken
+- Bewegen van objecten
+- Verschillende lichten
+- Geluid maken
+- Graven van zand
+
+4. hoe kan ik programmeren?
+- barcode
+- programma/software
+- kabel
+
+5. welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? (Elke student ten minste 5)
+welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken met een Q Edison?
+- De student kan oefeningen doen tegen RSI
+- De student kan de edison gebruiken om bijv blikjes cola te bezorgen.
+- Vertellen wat voor toonhoogte er afspeelt.
+- Pen aangeven
+- Informatie doorgeven door licht en geluid
+
+6. wat zijn de beperkingen van de Q Edison?
+welke gedragingen kun je niet uitlokken met een Q Edison? Waarom niet? (elke student ten minste 5)
 
 
 ---
