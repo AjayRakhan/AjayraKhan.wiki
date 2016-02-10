@@ -98,15 +98,33 @@ Tijdens een observatie kijk jij hoe een persoon doet en handelt. Hierdoor kan je
 - kabel
 
 5. welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? (Elke student ten minste 5)
-welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken met een Q Edison?
 - De student kan oefeningen doen tegen RSI
 - De student kan de edison gebruiken om bijv blikjes cola te bezorgen.
 - Vertellen wat voor toonhoogte er afspeelt.
 - Pen aangeven
 - Informatie doorgeven door licht en geluid
 
-6. wat zijn de beperkingen van de Q Edison?
+6.welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken met een Q Edison?
+- Zien (waar de student zich bevind)
+- Horen (wat er om zich heen gebeurd)
+- Geluid maken (om informatie door te geven)
+- Rijden (om zich voor te bewegen)
+- Licht geven (om de aandacht erbij te houden)
+
+7. wat zijn de beperkingen van de Q Edison?
+- Je moet het precies programmeren
+- Hij ziet geen gevaar
+- Hij kan niet praten
+- Hij kan een paar aantal signalen interpreteren
+- Hij kan door iemand anders gehackt worden
+- Hij werkt op batterijen
+
 welke gedragingen kun je niet uitlokken met een Q Edison? Waarom niet? (elke student ten minste 5)
+- Een actieve houding
+- slimmer maken
+- scherper zijn in zicht en doen
+- Hij kan er niet voor zorgen dat jij niet naar de wc hoeft
+- Hij kan er niet voor zorgen dat jij niet valt.
 
 
 ---
