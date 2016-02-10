@@ -49,8 +49,28 @@
 - Lever je vaak je huiswerk net voor de deadline in?
 - Kijk je vaak op de klok hoelang je precies aan het studeren ben?
 
-###4. Convergeren van vragen aan de doelgroep:
+###4. Convergeren van vragen aan de doelgroep in MoSCoW:
 - 
+
+###5. 5 testflows:
+- Laddering interview
+Door middel van een laddering interview kan je erachter komen hoe een student denkt en doet.
+
+- Focus group 
+Het doel van een focus group is om meerdere mensen erover te laten praten die punten met elkaar bespreken.
+
+- Enquete
+Uit een enquête kan je verschillende resultaten behalen die een persoon niet in je gezicht durft te zeggen of bekennen.
+
+- Huiswerk dagboek
+Een huiswerk dagboek zorgt ervoor dat je niets vergeet en weet hoe je hebt gehandeld.
+
+- Experiment observatie
+Een observatie kijk jij hoe een persoon doet en handelt. Hierdoor kan je goed observeren wat zo een student doet.
+
+###6. één flow om te testen:
+- 
+
 
 ---
 ---
