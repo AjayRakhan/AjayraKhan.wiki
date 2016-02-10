@@ -1,7 +1,7 @@
 # Welcome to the Ajay Rakhan wiki!
 
 ## Les02
-1. 20 problematische overgangen:
+###1. 20 problematische overgangen:
 - Slapen / Wakker
 - Vies / Schoon gedoucht
 - Stil Staand / Lopend
@@ -24,10 +24,10 @@
 - Typen / Schrijven
 - Haren vast / Haren Los
 
-2. Convergeren van problematische overgangen:
+###2. Convergeren van problematische overgangen:
 - Niets doen aan je huiswerk / Huiswerk gedaan hebben
 
-3. 20 vragen aan de doelgroep:
+###3. 20 vragen aan de doelgroep:
 - In welke dagdeel maak je jouw huiswerk?
 - Hoe lang besteed je ongeveer aan je huiswerk per week?
 - Hoe vind jij dat jou planningen gaan? 
@@ -49,7 +49,7 @@
 - Lever je vaak je huiswerk net voor de deadline in?
 - Kijk je vaak op de klok hoelang je precies aan het studeren ben?
 
-4. Convergeren van vragen aan de doelgroep:
+###4. Convergeren van vragen aan de doelgroep:
 - 
 
 ---
