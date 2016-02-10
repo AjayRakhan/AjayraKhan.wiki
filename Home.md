@@ -1,21 +1,77 @@
 # Welcome to the Ajay Rakhan wiki!
 
+## Les02
+1. 20 problematische overgangen:
+- Slapen / Wakker
+- Vies / Schoon gedoucht
+- Stil Staand / Lopend
+- Telefoon batterij leeg / Opgeladen
+- Thuis / Buiten
+- Lege maag / Volle maag
+- Sigaret uit / Sigaret aan
+- Warm in huis / Koud buiten
+- Kletsen / Stil
+- 4G / Wifi
+- s’ochtends / s'avonds
+- Regen / Stop met regenen
+- Huiswerk gedaan / Huiswerk niet gedaan
+- auto rijden / auto stilstaan
+- Relax gamen / Gestrest leren
+- Muziek maken / Muziek luisteren
+- Schrijven / Tekenen
+- Werken / Studeren
+- Bril af / Bril op
+- Typen / Schrijven
+- Haren vast / Haren Los
+
+2. Convergeren van problematische overgangen:
+- Niets doen aan je huiswerk / Huiswerk gedaan hebben
+
+3. 20 vragen aan de doelgroep:
+- In welke dagdeel maak je jouw huiswerk?
+- Hoe lang besteed je ongeveer aan je huiswerk per week?
+- Hoe vind jij dat jou planningen gaan? 
+- Maak je jouw huiswerk gelijk of stel je het uit tot het laatste moment?
+- Waar studeer je qua omgeving?
+- Wat heeft meer voorrang, leuke vakken of vakken waar je het meeste punten voor kan halen?
+- Waarom studeer je?
+- Vind je het aantal uur aan huiswerk wat word opgegeven gelijk aan de studievakken die je volgt?
+- Als je een 3 uur moet studeren, hoelang neem tussentijdse pauzes.
+- Als ik jouw vandaag een opdracht geef om te maken en het moet pas over 7 dagen af zijn. Wanneer zou je eraan beginnen als je weet dat het je 20 uur kost?
+- Wat denk jij dat je grootste obstakel is om te beginnen aan je huiswerk?
+- Heb je last van mensen om je heen als je jouw huiswerk maakt?
+- Luister je muziek tijdens het maken van je huiswerk?
+- Heb je film/series aan staan op de achtergrond tijdens je huiswerk maken?
+- Zet je jouw telefoon uit tijdens het maken van je huiswerk?
+- Ben je snel afgeleid door je telefoon?
+- Sta je liever vroeg op om te leren of ga je liever laat slapen door het leren?
+- Leer je beter als je weet dat je medestudenten ook aan het leren zijn?
+- Lever je vaak je huiswerk net voor de deadline in?
+- Kijk je vaak op de klok hoelang je precies aan het studeren ben?
+
+4. Convergeren van vragen aan de doelgroep:
+- 
+
+---
+---
+
+## Les 01
 ## Toepasselijkheid van menselijke maat op drones
-### 1. beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison)
+1. beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison)
 -`Waarnemen van materiaal`
 -`Bestuurbaar via sensoren`
 -`Geluid in decibel meten`
 -`Temperatuur meten`
 -`Besef van realiteit`
 
-### 2. beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones
+2. beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones
 -`Luisteren`
 -`Zien van objecten`
 -`Aanraken van objecten`
 -`Communiceren`
 -`Uitwijken van objecten`
 
-### 3. welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?
+3. welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?
 -`Ruimtelijk inzicht.`
 
 https://www.youtube.com/watch?v=Pkdcnmx1vCI
